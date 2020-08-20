@@ -16,3 +16,4 @@ Code Polaris へようこそ！
 | Discord 招待リンク | (**女性**限定) https://discord.gg/CTWDNYK | 一緒にもくもく作業したいときように試運用しています。 |
 | note マガジン | https://note.com/dzeyelid/m/mebbca4c9eb0a | Code Polaris メンバーの note 記事をピックアップするマガジンです。 |
 | YouTube チャンネル | https://www.youtube.com/channel/UCjm48JJ8JGI_IJonZW05B6Q?view_as=subscriber | Code Polaris のイベントアーカイブなど掲載予定です。 |
+| Twitter リスト | https://twitter.com/i/lists/1287188425708199936?s=20 | Code Polaris メンバーのツイートをまとめた Twitter リストです。リストに含めてよいよーって方はご一報ください ✨ |

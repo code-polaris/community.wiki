@@ -7,7 +7,7 @@
 
 ## Organization への参加方法
 
-※ コミュニティの方針に則り、女性限定です :ok_woman:
+※ **コミュニティの方針に則り、女性限定です** :ok_woman:
 
 以下の流れで [Code Polaris の Organization](https://github.com/code-polaris) に参加することができます。
 
@@ -30,7 +30,7 @@
 別途お知らせする Excel Online にアクセスいただき、「github_org_invitation」シートの **A列** の空いている行に **GitHub アカウント名** を記入し保存してください。
 
 ```
-※ 招待希望リストのURL は Slack で連絡します。
+※ 招待希望リストの URL は Slack で連絡します。
 ```
 
 ![Wating list for GitHub Organization invitation](./images/github-org-invitation_waiting-list.png)
@@ -49,6 +49,6 @@
 
 - [Check! GitHub で 2要素認証 (two-factor authentication) を設定する](https://zenn.dev/dzeyelid/articles/ccb8cacaee3120af34bc)
 
-招待の承認ができたら、[Code Polaris の Organization](https://github.com/code-polaris) の画面が表示されると思います。リポジトリの一覧に `community-internal` が表示されて入れば OK :ok_woman: です。
+招待の承認ができたら、[Code Polaris の Organization](https://github.com/code-polaris) の画面が表示されると思います。リポジトリの一覧に `community-space` が表示されて入れば OK :ok_woman: です。
 
 ![Joined Code Polaris organization successfully](./images/github-org-invitation_joined-successfully.png)
